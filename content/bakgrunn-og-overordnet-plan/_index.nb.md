@@ -1,8 +1,10 @@
 ---
 id: c053dc2c-7d54-4c59-81d7-0c0dcbf54ea4
-title: "Plan og status"
-linkTitle: "Plan og status"
+title: "Bakgrunn og overordnet plan"
+linkTitle: "Bakgrunn og overordnet plan"
 weight: 14
+aliases:
+ - /pilotering/pilot-2/plan-og-status/
 lastmod: 2026-12-02T02:35:22+01:00
 last_editor: Erik Hagen
 
