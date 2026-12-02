@@ -5,7 +5,7 @@ linkTitle: "Oppgaver og framdrift"
 weight: 15
 aliases:
  - /pilotering/pilot-2/annet/
-lastmod: 2026-12-02T02:35:22+01:00
+lastmod: 2026-12-02T02:40:00+01:00
 last_editor: Erik Hagen
 
 ---
